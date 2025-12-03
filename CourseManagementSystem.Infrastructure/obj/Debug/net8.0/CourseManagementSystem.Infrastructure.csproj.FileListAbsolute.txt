@@ -1,0 +1,15 @@
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\obj\Debug\net8.0\CourseManagementSystem.Infrastructure.csproj.AssemblyReference.cache
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\obj\Debug\net8.0\CourseManagementSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\obj\Debug\net8.0\CourseManagementSystem.Infrastructure.AssemblyInfoInputs.cache
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\obj\Debug\net8.0\CourseManagementSystem.Infrastructure.AssemblyInfo.cs
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\obj\Debug\net8.0\CourseManagementSystem.Infrastructure.csproj.CoreCompileInputs.cache
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\bin\Debug\net8.0\CourseManagementSystem.Infrastructure.deps.json
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\bin\Debug\net8.0\CourseManagementSystem.Infrastructure.dll
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\bin\Debug\net8.0\CourseManagementSystem.Infrastructure.pdb
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\bin\Debug\net8.0\CourseManagementSystem.Core.dll
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\bin\Debug\net8.0\CourseManagementSystem.Core.pdb
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\obj\Debug\net8.0\CourseMa.52DDF62A.Up2Date
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\obj\Debug\net8.0\CourseManagementSystem.Infrastructure.dll
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\obj\Debug\net8.0\refint\CourseManagementSystem.Infrastructure.dll
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\obj\Debug\net8.0\CourseManagementSystem.Infrastructure.pdb
+D:\ict pro\CourseManagementSystem\CourseManagementSystem.Infrastructure\obj\Debug\net8.0\ref\CourseManagementSystem.Infrastructure.dll
